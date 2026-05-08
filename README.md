@@ -236,7 +236,7 @@ This project was influenced by research into:
 
 ## Author
 
-Junior Ngakfumbe
+Junior Njeba Ngakfumbe
 
 ---
 
